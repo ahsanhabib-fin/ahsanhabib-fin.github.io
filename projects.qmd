@@ -17,6 +17,7 @@ Old Dominion University on Fall 2026.
 |---|---|---|
 | Homework 1 | [Topic] | [HTML](files/econometrics-hw1.html) |
 | Homework 2 | [Topic] | [HTML](files/econometrics-hw2.html) |
+| Project | Do Dividend Taxes Move Stock Prices? Evidence from the 2003 dividend tax cut | [Report (HTML)](files/Ahsan_Final_Project_Submission_File.html) · [R code](files/R_Code_for_data_analysis.R) · [Executive summary (PDF)](files/Executive_Summary_Ahsan.pdf) · [Video abstract (MP4)](files/Video_Abstract_Ahsan.mp4) |
 
 <!-- Add each row back once the assignment is rendered into files/
 | Homework 3 | [Topic] | [HTML](files/econometrics-hw3.html) |
